@@ -52,7 +52,7 @@
      (python-mode . "python,tornado,django") (ruby-mode . "ruby,rubygems") (sh-mode . "bash,manpages")
      (sql-mode . "psql") (terraform-mode . "terraform")))
  '(default-frame-alist '((height . 54) (width . 160) (top . 160) (left . 475)))
- '(default-input-method "russian-computer")
+ '(default-input-method "ukrainian-computer")
  '(delete-selection-mode t)
  '(dired-auto-revert-buffer 'dired-directory-changed-p)
  '(dired-free-space nil)
