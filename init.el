@@ -16,6 +16,19 @@
 (if (eq system-type 'darwin)
     (setq trash-directory "~/.Trash"))
 
+(defun clean-clipboard (orig-fun)
+  "Normalize CR endings, bullets, and smart quotes via ORIG-FUN."
+  (let ((text (funcall orig-fun)))
+    (if (stringp text)
+        (let* ((s (replace-regexp-in-string "\r\n?" "\n" text))
+               (s (replace-regexp-in-string "^[ \t]*[•·][ \t\u00a0]+" "* " s))
+               (s (replace-regexp-in-string "[’‘]" "'" s))
+               (s (replace-regexp-in-string "[“”]" "\"" s)))
+          s)
+      text)))
+
+(advice-add 'gui-selection-value :around #'clean-clipboard)
+
 (custom-set-variables
  ;; custom-set-variables was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
