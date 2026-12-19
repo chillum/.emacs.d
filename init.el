@@ -38,7 +38,7 @@
      (apache-mode . "apache") (nginx-mode . "nginx") (puppet-mode . "puppet") (go-mode . "godoc,go")
      (python-mode . "python,tornado,django") (ruby-mode . "ruby,rubygems") (sh-mode . "bash,manpages")
      (sql-mode . "psql") (terraform-mode . "terraform")))
- '(default-frame-alist '((height . 54) (width . 170) (top . 160) (left . 475)))
+ '(default-frame-alist '((height . 54) (width . 160) (top . 160) (left . 475)))
  '(default-input-method "russian-computer")
  '(dired-auto-revert-buffer 'dired-directory-changed-p)
  '(dired-free-space nil)
@@ -85,6 +85,7 @@
  '(sentence-end-double-space nil)
  '(server-mode t)
  '(show-paren-mode t)
+ '(split-width-threshold 180)
  '(sql-product 'postgres)
  '(tab-width 4)
  '(tool-bar-mode nil)
@@ -137,7 +138,7 @@
       (exec-path-from-shell-initialize))
 
   (projectile-mode t)
-  (projectile-register-project-type 'ruby-rake '("Rakefile") :compile "rake" :test "rake test")
+  (projectile-register-project-type 'rake '("Rakefile") :compile "rake" :test "rake test")
   (projectile-register-project-type 'make '("Makefile") :compile "make" :test "make test")
   (global-flycheck-mode t)
 
@@ -147,6 +148,7 @@
 
   (global-set-key "\C-cm" 'magit-status)
   (global-set-key "\C-cp" 'flycheck-list-errors)
+  (global-set-key "\C-co" 'projectile-compile-project)
   (global-set-key "\C-cd" 'dash-at-point)
 
   (add-to-list 'auto-mode-alist '("\\.ya?ml\\.\\(go\\)?tmpl\\'" . yaml-mode))
