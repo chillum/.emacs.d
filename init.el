@@ -53,6 +53,7 @@
      (sql-mode . "psql") (terraform-mode . "terraform")))
  '(default-frame-alist '((height . 54) (width . 160) (top . 160) (left . 475)))
  '(default-input-method "russian-computer")
+ '(delete-selection-mode t)
  '(dired-auto-revert-buffer 'dired-directory-changed-p)
  '(dired-free-space nil)
  '(dired-listing-switches "-alh")
@@ -128,7 +129,7 @@
 
 (global-set-key "\C-x\C-b" 'ibuffer)
 
-(global-set-key (kbd "s-w") 'kill-this-buffer)
+(global-set-key (kbd "s-w") 'kill-current-buffer)
 (global-set-key (kbd "s-o") 'find-file)
 
 (add-to-list 'auto-mode-alist '("\\.\\(?:service\\|socket\\|target\\|timer\\|cnf\\)\\'" . conf-mode))
