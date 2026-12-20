@@ -80,7 +80,7 @@
   :config
   (setq apache-indent-level 2))
 (use-package projectile
-  :bind ("C-c o" . projectile-compile-project)
+  :bind ("C-c p" . projectile-compile-project)
   :functions projectile-register-project-type
   :config (projectile-mode t)
   (projectile-register-project-type 'rake '("Rakefile") :compile "rake" :test "rake test")
@@ -88,7 +88,7 @@
 (use-package dash-at-point
   :bind ("C-c d" . dash-at-point))
 (use-package flycheck
-  :bind ("C-c p" . flycheck-list-errors)
+  :bind ("C-c l" . flycheck-list-errors)
   :init (global-flycheck-mode t))
 (use-package magit
   :bind ("C-c m" . magit-status)
