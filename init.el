@@ -43,6 +43,9 @@
 (use-package java-mode
   :mode ("\\.groovy\\'"
          "Jenkinsfile"))
+(use-package json-ts-mode
+  :mode "\\.js[hl]intrc\\'"
+  :init (add-to-list 'major-mode-remap-alist '(js-json-mode . json-ts-mode)))
 
 ;; clipboard normalization
 (defun clean-clipboard (orig-fun)
@@ -97,8 +100,6 @@
   :mode "\\.text\\'")
 (use-package js2-mode
   :mode "\\.js\\'")
-(use-package json-mode
-  :mode "\\.js[hl]intrc\\'")
 (use-package nginx-mode
   :mode "/nginx/sites-\\(available\\|enabled\\)/")
 (use-package yaml-mode

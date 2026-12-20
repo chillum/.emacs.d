@@ -68,7 +68,7 @@
  '(package-selected-packages
    '(ansible apache-mode color-theme-sanityinc-solarized company csv-mode dash-at-point dockerfile-mode
              exec-path-from-shell flx-ido flycheck git-modes go-mode go-template-helper-mode go-template-mode haml-mode
-             inf-ruby js2-mode json-mode magit markdown-mode move-text nginx-mode php-mode projectile puppet-mode rg
+             inf-ruby js2-mode magit markdown-mode move-text nginx-mode php-mode projectile puppet-mode rg
              terraform-mode whitespace-cleanup-mode yaml-mode))
  '(projectile-mode t nil (projectile))
  '(projectile-mode-line '(:eval (format " [%s]" (projectile-project-name))))
