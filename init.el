@@ -26,14 +26,13 @@
  ("s-w" . kill-current-buffer)
  ("s-o" . find-file))
 
+(fset 'perl-mode 'cperl-mode)
+
 (use-package dired-x
   :hook (dired-mode . dired-omit-mode))
-
 (use-package flyspell
   :if (executable-find "aspell")
   :hook (text-mode . flyspell-mode))
-
-(fset 'perl-mode 'cperl-mode)
 
 (use-package conf-mode
   :mode "\\.\\(service\\|socket\\|target\\|timer\\|cnf\\)\\'")
