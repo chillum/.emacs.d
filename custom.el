@@ -71,7 +71,7 @@
              whitespace-cleanup-mode yaml-mode))
  '(projectile-mode t nil (projectile))
  '(projectile-mode-line '(:eval (format " [%s]" (projectile-project-name))))
- '(projectile-mode-line-prefix " Proj")
+ '(projectile-mode-line-prefix " P")
  '(require-final-newline 'ask)
  '(ring-bell-function 'ignore)
  '(sentence-end-double-space nil)
