@@ -1,4 +1,4 @@
-;;; customize.el -- Emacs configuration  -*- lexical-binding: t; -*-
+;;; custom.el -- Emacs configuration  -*- lexical-binding: t; -*-
 ;;; Commentary:
 ;;;  M-x customize variables and faces
 ;;; Code:
@@ -95,5 +95,5 @@
  ;; If there is more than one, they won't work right.
  '(ansible::task-label-face ((t nil))))
 
-(provide 'customize)
-;;; customize.el ends here
+(provide 'custom)
+;;; custom.el ends here

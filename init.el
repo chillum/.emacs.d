@@ -14,7 +14,7 @@
                 "12"))
 
 ;; M-x customize
-(setq custom-file (expand-file-name "customize.el" user-emacs-directory))
+(setq custom-file (expand-file-name "custom.el" user-emacs-directory))
 (load-file custom-file)
 
 ;; base configuration
