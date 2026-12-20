@@ -15,7 +15,6 @@
    '((java-mode . "java") (awk-mode . "awk") (other . "stroustrup")))
  '(column-number-mode t)
  '(company-idle-delay 0.25)
- '(company-lighter-base "Comp")
  '(company-minimum-prefix-length 2)
  '(css-indent-offset 2)
  '(custom-safe-themes

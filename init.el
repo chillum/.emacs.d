@@ -75,12 +75,9 @@
 (use-package move-text
   :init (move-text-default-bindings))
 
-(add-hook 'prog-mode-hook 'company-mode)
-(add-hook 'prog-mode-hook 'whitespace-cleanup-mode)
-
-(use-package apache-mode
-  :config
-  (setq apache-indent-level 2))
+(use-package company
+  :config (setq company-lighter nil)
+  :hook (prog-mode-hook . company-mode))
 (use-package projectile
   :bind
   ("C-c o" . projectile-compile-project)
@@ -97,6 +94,9 @@
 (use-package magit
   :bind ("C-c m" . magit-status)
   :mode ("/\\.dockerignore\\'" . gitignore-mode))
+
+(use-package apache-mode
+  :config (setq apache-indent-level 2))
 (use-package markdown-mode
   :mode "\\.text\\'")
 (use-package js2-mode
@@ -108,6 +108,13 @@
          "/\\.kube/config\\'"
          "\\.ebextensions/.*\\.config\\'")
   :hook (yaml-mode . go-template-helper-mode))
+
+(use-package whitespace-cleanup-mode
+  :hook (prog-mode-hook . whitespace-cleanup-mode)
+  :config (let ((entry (assq 'whitespace-cleanup-mode minor-mode-alist)))
+            (when entry ; move to the end of modebar
+              (setq minor-mode-alist
+                    (append (delq entry minor-mode-alist) (list entry))))))
 
 (provide 'init)
 ;;; init.el ends here
