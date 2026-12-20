@@ -1,7 +1,7 @@
 ## emacs.d
 
 Emacs config  
-Emacs 25+ is recommended  
+Emacs 29+ is required  
 License: public domain
 
 ### Usage
