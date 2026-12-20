@@ -85,6 +85,7 @@
   :bind
   ("C-c o" . projectile-compile-project)
   ("C-c t" . projectile-test-project)
+  ("C-c f" . projectile-find-references)
   :functions projectile-register-project-type
   :config
   (projectile-register-project-type 'rake '("Rakefile") :compile "rake" :test "rake test")
