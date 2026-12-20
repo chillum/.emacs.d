@@ -23,6 +23,7 @@
 
 (bind-keys
  ("C-x C-b" . ibuffer)
+ ("C-c q" . comment-line)
  ("s-w" . kill-current-buffer)
  ("s-o" . find-file))
 
