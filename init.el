@@ -27,7 +27,7 @@
  ("s-w" . kill-current-buffer)
  ("s-o" . find-file))
 
-(fset 'perl-mode 'cperl-mode)
+(defalias 'perl-mode 'cperl-mode)
 
 (use-package dired-x
   :hook (dired-mode . dired-omit-mode))
