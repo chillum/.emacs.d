@@ -81,14 +81,13 @@
 (use-package projectile
   :bind ("C-c p" . projectile-compile-project)
   :functions projectile-register-project-type
-  :config (projectile-mode t)
+  :config
   (projectile-register-project-type 'rake '("Rakefile") :compile "rake" :test "rake test")
   (projectile-register-project-type 'make '("Makefile") :compile "make" :test "make test"))
 (use-package dash-at-point
   :bind ("C-c d" . dash-at-point))
 (use-package flycheck
-  :bind ("C-c l" . flycheck-list-errors)
-  :init (global-flycheck-mode t))
+  :bind ("C-c l" . flycheck-list-errors))
 (use-package magit
   :bind ("C-c m" . magit-status)
   :mode ("/\\.dockerignore\\'" . gitignore-mode))

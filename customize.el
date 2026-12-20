@@ -41,6 +41,7 @@
  '(flycheck-completion-system 'ido)
  '(flyspell-mode-line-string " Spell")
  '(global-auto-revert-mode t)
+ '(global-flycheck-mode t)
  '(global-visual-line-mode t)
  '(icomplete-mode t)
  '(ido-everywhere t)
@@ -68,7 +69,9 @@
              exec-path-from-shell flx-ido flycheck git-modes go-mode go-template-helper-mode go-template-mode haml-mode
              inf-ruby js2-mode json-mode magit markdown-mode move-text nginx-mode php-mode projectile puppet-mode rg
              terraform-mode whitespace-cleanup-mode yaml-mode))
+ '(projectile-mode t nil (projectile))
  '(projectile-mode-line '(:eval (format " [%s]" (projectile-project-name))))
+ '(projectile-mode-line-prefix " Proj")
  '(require-final-newline 'ask)
  '(ring-bell-function 'ignore)
  '(sentence-end-double-space nil)
