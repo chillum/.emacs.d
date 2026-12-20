@@ -85,6 +85,7 @@
  '(magit-push-always-verify nil)
  '(magit-revert-buffers t t)
  '(make-backup-files nil)
+ '(mouse-scroll-delay 0)
  '(package-archives
    '(("melpa" . "https://melpa.org/packages/") ("gnu" . "https://elpa.gnu.org/packages/")
      ("nongnu" . "https://elpa.nongnu.org/nongnu/")))
