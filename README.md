@@ -11,5 +11,5 @@ License: public domain
 
 ### Windows notes
 
-1. You should have DejaVu fonts [installed](http://dejavu-fonts.org/wiki/Download)
+1. You should have DejaVu fonts [installed](https://dejavu-fonts.github.io)
 2. You should set `%HOME%` to `%HOMEDRIVE%%HOMEPATH%`
