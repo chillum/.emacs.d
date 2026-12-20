@@ -122,6 +122,7 @@
   :mode "/nginx/sites-\\(available\\|enabled\\)/")
 (use-package yaml-mode
   :mode ("\\.ya?ml\\.\\(go\\)?tmpl\\'"
+         "yarn\\.lock\\'"
          "/\\.kube/config\\'"
          "\\.ebextensions/.*\\.config\\'")
   :hook (yaml-mode . go-template-helper-mode))
