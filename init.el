@@ -103,7 +103,7 @@
   :mode ("\\.ya?ml\\.\\(go\\)?tmpl\\'"
          "/\\.kube/config\\'"
          "\\.ebextensions/.*\\.config\\'")
-  :config (add-hook 'yaml-mode-hook 'go-template-helper-mode))
+  :hook (yaml-mode . go-template-helper-mode))
 
 (provide 'init)
 ;;; init.el ends here
