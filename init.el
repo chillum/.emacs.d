@@ -1,4 +1,4 @@
-;;; init.el -- Emacs configuration  -*- lexical-binding: t; -*-
+;;; init.el -- Emacs configuration -*- lexical-binding: t; -*-
 ;;; Commentary:
 ;;;  https://github.com/chillum/.emacs.d
 ;;; Code:
@@ -10,8 +10,7 @@
                 (if (eq system-type 'darwin)
                     "Menlo"
                   "DejaVu Sans Mono")
-                "-"
-                "12"))
+                "-" "12"))
 
 ;; M-x customize
 (setq custom-file (expand-file-name "custom.el" user-emacs-directory))
@@ -46,7 +45,8 @@
          "Jenkinsfile"))
 (use-package json-ts-mode
   :mode "\\.js[hl]intrc\\'"
-  :init (add-to-list 'major-mode-remap-alist '(js-json-mode . json-ts-mode)))
+  :init (add-to-list 'major-mode-remap-alist
+                     '(js-json-mode . json-ts-mode)))
 
 ;; clipboard normalization
 (defun clean-clipboard (orig-fun)
@@ -67,8 +67,9 @@
 (unless package-alist (package-refresh-contents))
 (package-install-selected-packages)
 
-(if window-system
-    (load-theme 'sanityinc-solarized-dark))
+(use-package color-theme-sanityinc-solarized
+  :if window-system
+  :init (load-theme 'sanityinc-solarized-dark))
 
 (use-package exec-path-from-shell
   :if (eq window-system 'ns)
@@ -86,8 +87,10 @@
   ("C-c f" . projectile-find-references)
   :functions projectile-register-project-type
   :config
-  (projectile-register-project-type 'rake '("Rakefile") :compile "rake" :test "rake test")
-  (projectile-register-project-type 'make '("Makefile") :compile "make" :test "make test"))
+  (projectile-register-project-type
+   'rake '("Rakefile") :compile "rake" :test "rake test")
+  (projectile-register-project-type
+   'make '("Makefile") :compile "make" :test "make test"))
 (use-package dash-at-point
   :bind ("C-c d" . dash-at-point))
 (use-package flycheck

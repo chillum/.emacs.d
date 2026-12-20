@@ -1,4 +1,4 @@
-;;; custom.el -- Emacs configuration  -*- lexical-binding: t; -*-
+;;; custom.el -- Emacs configuration -*- lexical-binding: t; -*-
 ;;; Commentary:
 ;;;  M-x customize variables and faces
 ;;; Code:
