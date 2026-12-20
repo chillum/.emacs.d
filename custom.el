@@ -59,6 +59,7 @@
  '(magit-auto-revert-mode nil)
  '(magit-push-always-verify nil)
  '(magit-revert-buffers t t)
+ '(magit-section-initial-visibility-alist '((stashes . hide) (untracked . show)))
  '(make-backup-files nil)
  '(mouse-scroll-delay 0)
  '(package-archives
