@@ -51,7 +51,6 @@
  '(indent-tabs-mode nil)
  '(inhibit-startup-screen t)
  '(initial-scratch-message nil)
- '(jedi:complete-on-dot t)
  '(js-indent-level 2)
  '(js2-basic-offset 2)
  '(js2-include-node-externs t)
@@ -83,12 +82,7 @@
  '(tab-width 4)
  '(tool-bar-mode nil)
  '(tramp-default-method "ssh")
- '(use-short-answers t)
- '(web-mode-code-indent-offset 2)
- '(web-mode-css-indent-offset 2)
- '(web-mode-enable-auto-closing nil)
- '(web-mode-enable-auto-quoting nil)
- '(web-mode-markup-indent-offset 2))
+ '(use-short-answers t))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
