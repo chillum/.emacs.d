@@ -37,6 +37,7 @@
    "^\\.DS_Store$\\|^Thumbs\\.db$\\|^\\.CFUserTextEncoding$\\|^\\.localized$\\|^\\.git$\\|^\\.terraform$\\|^\\.ruby-lsp$\\|^\\.$")
  '(dired-recursive-copies 'always)
  '(dired-recursive-deletes 'always)
+ '(eldoc-minor-mode-string nil)
  '(eshell-hist-ignoredups t)
  '(fill-column 120)
  '(flycheck-completion-system 'ido)
@@ -68,8 +69,8 @@
  '(package-selected-packages
    '(ansible apache-mode color-theme-sanityinc-solarized company csv-mode dash-at-point dockerfile-mode
              exec-path-from-shell flx-ido flycheck git-modes go-mode go-template-helper-mode go-template-mode haml-mode
-             inf-ruby js2-mode magit markdown-mode move-text nginx-mode php-mode projectile puppet-mode
-             terraform-mode whitespace-cleanup-mode yaml-mode))
+             inf-ruby js2-mode magit markdown-mode move-text nginx-mode php-mode projectile puppet-mode terraform-mode
+             whitespace-cleanup-mode yaml-mode))
  '(projectile-mode t nil (projectile))
  '(projectile-mode-line '(:eval (format " [%s]" (projectile-project-name))))
  '(projectile-mode-line-prefix " Proj")
