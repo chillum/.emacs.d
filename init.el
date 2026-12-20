@@ -34,6 +34,8 @@
   :if (executable-find "aspell")
   :hook (text-mode . flyspell-mode))
 
+(use-package text-mode
+  :mode "NOTICE\\|LICENSE\\'")
 (use-package conf-mode
   :mode "\\.\\(service\\|socket\\|target\\|timer\\|cnf\\)\\'")
 (use-package shell-script-mode
@@ -94,7 +96,18 @@
 (use-package dash-at-point
   :bind ("C-c d" . dash-at-point))
 (use-package flycheck
-  :bind ("C-c l" . flycheck-list-errors))
+  :bind ("C-c l" . flycheck-list-errors)
+  :functions flycheck-checker-get
+  ; don't fail on every @use from local dir in sass
+  :config (with-eval-after-load 'flycheck
+            (let ((cmd (flycheck-checker-get 'scss 'command)))
+              (unless (assoc 'eval cmd)
+                (setf (flycheck-checker-get 'scss 'command)
+                      (append (butlast cmd)
+                              '((eval (when buffer-file-name
+                                        (concat "--load-path="
+                                                (file-name-directory buffer-file-name)))))
+                              (last cmd)))))))
 (use-package magit
   :bind ("C-c m" . magit-status)
   :mode ("/\\.dockerignore\\'" . gitignore-mode))
