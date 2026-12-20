@@ -79,7 +79,9 @@
   :config
   (setq apache-indent-level 2))
 (use-package projectile
-  :bind ("C-c p" . projectile-compile-project)
+  :bind
+  ("C-c o" . projectile-compile-project)
+  ("C-c t" . projectile-test-project)
   :functions projectile-register-project-type
   :config
   (projectile-register-project-type 'rake '("Rakefile") :compile "rake" :test "rake test")
