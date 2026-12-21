@@ -58,6 +58,8 @@
  '(js2-skip-preprocessor-directives t)
  '(large-file-warning-threshold nil)
  '(magit-auto-revert-mode nil)
+ '(magit-no-confirm
+   '(set-and-push amend-published rebase-published edit-published))
  '(magit-push-always-verify nil)
  '(magit-revert-buffers t t)
  '(magit-section-initial-visibility-alist '((stashes . hide) (untracked . show)))
