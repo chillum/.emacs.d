@@ -24,7 +24,9 @@
  ("C-x C-b" . ibuffer)
  ("C-c q" . comment-line)
  ("s-w" . kill-current-buffer)
- ("s-o" . find-file))
+ ("s-o" . find-file)
+ ("<C-wheel-up>" . mwheel-scroll)
+ ("<C-wheel-down>" . mwheel-scroll))
 
 (defalias 'perl-mode 'cperl-mode)
 
