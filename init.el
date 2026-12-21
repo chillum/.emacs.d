@@ -43,6 +43,8 @@
   :mode "\\.\\(service\\|socket\\|target\\|timer\\|cnf\\)\\'")
 (use-package shell-script-mode
   :mode "\\.zsh_history\\'")
+(use-package ruby-mode
+  :mode "\\.irb_history\\'")
 (use-package xml-mode
   :mode "\\.plist\\'")
 (use-package java-mode
