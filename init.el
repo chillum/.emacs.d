@@ -23,6 +23,7 @@
 (bind-keys
  ("C-x C-b" . ibuffer)
  ("C-c q" . comment-line)
+ ("C-c k" . kill-current-buffer)
  ("s-w" . kill-current-buffer)
  ("s-o" . find-file)
  ("<C-wheel-up>" . mwheel-scroll)
