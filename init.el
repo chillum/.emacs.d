@@ -27,7 +27,9 @@
  ("s-w" . kill-current-buffer)
  ("s-o" . find-file)
  ("<C-wheel-up>" . mwheel-scroll)
- ("<C-wheel-down>" . mwheel-scroll))
+ ("<C-wheel-down>" . mwheel-scroll)
+ :map emacs-lisp-mode-map
+ ("C-c u" . customize-variable))
 
 (defalias 'perl-mode 'cperl-mode)
 
