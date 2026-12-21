@@ -92,7 +92,7 @@
   :bind
   ("C-c o" . projectile-compile-project)
   ("C-c t" . projectile-test-project)
-  ("C-c f" . projectile-find-references)
+  ("C-c f" . projectile-search)
   :functions projectile-register-project-type
   :config
   (projectile-register-project-type

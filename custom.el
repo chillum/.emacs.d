@@ -71,7 +71,7 @@
  '(package-selected-packages
    '(ansible apache-mode color-theme-sanityinc-solarized company csv-mode dockerfile-mode exec-path-from-shell flx-ido
              flycheck git-modes go-mode go-template-helper-mode go-template-mode haml-mode inf-ruby js2-mode magit
-             markdown-mode move-text nginx-mode php-mode powershell projectile puppet-mode terraform-mode
+             markdown-mode move-text nginx-mode php-mode powershell projectile puppet-mode rg terraform-mode
              whitespace-cleanup-mode yaml-mode))
  '(projectile-mode t nil (projectile))
  '(projectile-mode-line '(:eval (format " [%s]" (projectile-project-name))))
@@ -86,7 +86,8 @@
  '(tab-width 4)
  '(tool-bar-mode nil)
  '(tramp-default-method "ssh")
- '(use-short-answers t))
+ '(use-short-answers t)
+ '(xref-search-program 'ripgrep))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
