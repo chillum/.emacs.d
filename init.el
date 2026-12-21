@@ -101,6 +101,7 @@
   (projectile-register-project-type
    'make '("Makefile") :compile "make" :test "make test"))
 (use-package dash-at-point
+  :if (package-installed-p 'dash-at-point)
   :bind ("C-c d" . dash-at-point))
 (use-package flycheck
   :bind ("C-c l" . flycheck-list-errors)
