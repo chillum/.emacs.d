@@ -48,7 +48,7 @@
  '(icomplete-mode t)
  '(ido-everywhere t)
  '(ido-mode 'both nil (ido))
- '(ido-save-directory-list-file "~/.emacs.d/ido.last")
+ '(ido-save-directory-list-file "~/.emacs.d/ido.eld")
  '(indent-tabs-mode nil)
  '(inhibit-startup-screen t)
  '(initial-scratch-message nil)
