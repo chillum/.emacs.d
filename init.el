@@ -77,7 +77,6 @@
 (package-install-selected-packages)
 
 (use-package color-theme-sanityinc-solarized
-  :if window-system
   :init (load-theme 'sanityinc-solarized-dark))
 
 (use-package exec-path-from-shell
